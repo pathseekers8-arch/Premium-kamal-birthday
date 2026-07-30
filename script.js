@@ -1,0 +1,1 @@
+const s=new Date('2026-05-04');setInterval(()=>{let d=Math.floor((Date.now()-s)/86400000);let c=document.getElementById('count');if(c)c.innerText='Together for '+d+' days ❤️';},100);
